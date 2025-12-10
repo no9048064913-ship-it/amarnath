@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cmm knowledge world</title>
+    
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Noto Sans Malayalam -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans Malayalam"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            light: '#8B5CF6', // Violet
+                            DEFAULT: '#7C3AED',
+                            dark: '#6D28D9',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Noto Sans Malayalam', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+        .link-item {
+            transition: all 0.3s ease;
+        }
+        .link-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="text-gray-800 flex justify-center py-10 px-4">
+
+    <!-- Main Container -->
+    <div class="glass-card w-full max-w-md rounded-3xl shadow-2xl overflow-hidden p-8 flex flex-col items-center relative">
+        
+        <!-- Profile Section -->
+        <div class="flex flex-col items-center mb-8 w-full">
+            <!-- Profile Image Container -->
+            <div class="relative mb-4">
+                <div class="w-28 h-28 rounded-full overflow-hidden border-4 border-white shadow-lg">
+                    <!-- Placeholder Image - Replace src with your image URL -->
+                    <img src="../img/logo.png" alt="Profile Picture">
+                </div>
+                <!-- Verification Badge (Optional) -->
+                <div class="absolute bottom-1 right-1 bg-blue-500 text-white rounded-full w-7 h-7 flex items-center justify-center border-2 border-white text-xs">
+                    <i class="fas fa-check"></i>
+                </div>
+            </div>
+
+            <h1 class="text-2xl font-bold text-gray-900 mb-1">CMM Knowledge World</h1>
+            <p class="text-gray-600 text-center text-sm">ഡിജിറ്റൽ ക്രിയേറ്റർ & ഡിസൈനർ</p>
+            <p class="text-gray-500 text-center text-xs mt-2 px-4">നല്ല ഡിസൈനുകൾ ചെയ്യാനും പുതിയ കാര്യങ്ങൾ പഠിക്കാനും ഇഷ്ടപ്പെടുന്നു.</p>
+        </div>
+
+        <!-- Links Section -->
+        <div class="w-full space-y-4">
+
+            <!-- Link 1: YouTube -->
+            <a href="https://youtube.com" target="_blank" class="link-item group flex items-center p-4 bg-white border border-gray-200 rounded-xl hover:border-red-500 hover:bg-red-50 cursor-pointer text-decoration-none">
+                <div class="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center text-red-600 mr-4 group-hover:bg-red-600 group-hover:text-white transition-colors">
+                    <i class="fab fa-youtube text-xl"></i>
+                </div>
+                <div class="flex-1">
+                    <h3 class="font-bold text-gray-800 group-hover:text-red-700">യൂട്യൂബ് ചാനൽ</h3>
+                    <p class="text-xs text-gray-500">എന്റെ പുതിയ വീഡിയോകൾ കാണാം</p>
+                </div>
+                <div class="text-gray-400">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+            </a>
+
+            <!-- Link 2: WhatsApp -->
+            <a href="https://wa.me/" target="_blank" class="link-item group flex items-center p-4 bg-white border border-gray-200 rounded-xl hover:border-green-500 hover:bg-green-50 cursor-pointer text-decoration-none">
+                <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center text-green-600 mr-4 group-hover:bg-green-600 group-hover:text-white transition-colors">
+                    <i class="fab fa-whatsapp text-xl"></i>
+                </div>
+                <div class="flex-1">
+                    <h3 class="font-bold text-gray-800 group-hover:text-green-700">വാട്സാപ്പ്</h3>
+                    <p class="text-xs text-gray-500">എനിക്ക് മെസ്സേജ് അയക്കൂ</p>
+                </div>
+                <div class="text-gray-400">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+            </a>
+
+            <!-- Link 3: Instagram -->
+            <a href="https://instagram.com" target="_blank" class="link-item group flex items-center p-4 bg-white border border-gray-200 rounded-xl hover:border-pink-500 hover:bg-pink-50 cursor-pointer text-decoration-none">
+                <div class="w-12 h-12 bg-pink-100 rounded-full flex items-center justify-center text-pink-600 mr-4 group-hover:bg-pink-600 group-hover:text-white transition-colors">
+                    <i class="fab fa-instagram text-xl"></i>
+                </div>
+                <div class="flex-1">
+                    <h3 class="font-bold text-gray-800 group-hover:text-pink-700">ഇൻസ്റ്റാഗ്രാം</h3>
+                    <p class="text-xs text-gray-500">ഫോട്ടോകളും വിശേഷങ്ങളും</p>
+                </div>
+                <div class="text-gray-400">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+            </a>
+
+             <!-- Link 4: Website/Portfolio -->
+             <a href="#" target="_blank" class="link-item group flex items-center p-4 bg-white border border-gray-200 rounded-xl hover:border-blue-500 hover:bg-blue-50 cursor-pointer text-decoration-none">
+                <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mr-4 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                    <i class="fas fa-globe text-xl"></i>
+                </div>
+                <div class="flex-1">
+                    <h3 class="font-bold text-gray-800 group-hover:text-blue-700">വെബ്സൈറ്റ്</h3>
+                    <p class="text-xs text-gray-500">എന്റെ വർക്കുകൾ കാണാം</p>
+                </div>
+                <div class="text-gray-400">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+            </a>
+
+        </div>
+
+        <!-- Social Icons Footer -->
+        <div class="mt-8 flex space-x-6 text-gray-400">
+            <a href="#" class="hover:text-blue-600 transition-colors"><i class="fab fa-facebook text-xl"></i></a>
+            <a href="#" class="hover:text-blue-400 transition-colors"><i class="fab fa-twitter text-xl"></i></a>
+            <a href="#" class="hover:text-blue-700 transition-colors"><i class="fab fa-linkedin text-xl"></i></a>
+            <a href="mailto:email@example.com" class="hover:text-red-500 transition-colors"><i class="fas fa-envelope text-xl"></i></a>
+        </div>
+
+        <div class="mt-4 text-xs text-gray-400">
+            © 2024 Your Name
+        </div>
+
+    </div>
+
+    <!-- Simple Script just to show interactions work (no complex logic needed for static site) -->
+    <script>
+        console.log("Profile page loaded successfully!");
+    </script>
+</body>
+</html>
